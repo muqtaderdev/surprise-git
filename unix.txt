@@ -1,0 +1,10 @@
+1. sudo useradd user_name 
+2. sudo usermod -aG user
+3. whoami
+4. who 
+5. cat /etc/passwd
+6. su user_name
+7. userdel user_name 
+8. getent passwd user_name 
+9. id user_name
+10. exit
