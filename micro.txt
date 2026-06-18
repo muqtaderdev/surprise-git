@@ -7,7 +7,6 @@ step 6 git checkout
 step 7 git log --oneline 
 step 8 git reset --soft/hard 
 step 9 git revert 
-step 10 git fetch  
-step 11 git rebase 
+ 
 
 
