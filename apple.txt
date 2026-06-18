@@ -1,0 +1,8 @@
+step 1 git init [for initialization of git ]
+step 2 git config user.name user_name [this is for configuration of username] 
+step 3 git config user.email user_email [this is for configuration of the email]
+step 4 git add . [this is for adding all the files to git]
+step 5 git commit -m "commmit message" [this is for adding the commit message and also commiting the files]
+step 6 git remote add origin URL [this is for estabilishing the conection]
+step 7 git push/pull orgin master [to push or pull the file or folder to git repo] 
+
