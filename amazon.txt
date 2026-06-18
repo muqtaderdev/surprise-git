@@ -1,0 +1,6 @@
+ls -l → Lists file permissions and ownership of files/directories.
+
+chmod → Changes read, write, execute permissions using symbolic (u+x) or numeric (755) modes.
+
+chown → Changes the owner of a file or directory (chown user file).
+
